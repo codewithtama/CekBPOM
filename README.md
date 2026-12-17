@@ -208,3 +208,17 @@ Alur kerja GitHub Actions terkonfigurasi di [`.github/workflows/release.yml`](.g
   - **Penggunaan Non-Komersial**: Bebas digunakan, dipelajari, dan dimodifikasi untuk tujuan pribadi, edukasi, dan riset non-komersial.
   - **Pembatasan Penjualan & Hak Royalti**: Dilarang keras memperjualbelikan, menyewakan, melisensikan ulang, atau memonetisasi perangkat lunak ini tanpa pemberitahuan serta izin tertulis terlebih dahulu dari Pemegang Hak Cipta (*Dimas Alfa Pratama / codewithtama*). Setiap penjualan atau monetisasi komersial wajib memberikan komisi/royalti sebesar **10% (sepuluh persen)** dari total pendapatan kotor (*gross revenue*) kepada Pemegang Hak Cipta.
 - **Disclaimer**: Aplikasi ini dikembangkan secara independen oleh komunitas dan masyarakat untuk kepentingan keterbukaan informasi publik perlindungan konsumen. Seluruh data izin edar BPOM, sertifikat halal BPJPH, dan merek terdaftar HKI bersumber langsung dari data publik pangkalan data resmi lembaga terkait (BPOM RI, BPJPH Kemenag RI, dan DJKI Kemenkumham RI).
+
+---
+
+<!-- AUTO-UPDATE:START -->
+**⏰ Diperbarui pada:**
+- **WIB:** Kamis, 17 Desember 2026 17:20:00 WIB
+- **WITA:** Kamis, 17 Desember 2026 18:20:00 WITA
+- **WIT:** Kamis, 17 Desember 2026 19:20:00 WIT
+
+**💡 Kutipan Inspiratif:**
+> *"First, solve the problem. Then, write the code."* — John Johnson
+
+🤝 **Jangan lupa follow:** [Instagram @tams_kaisar](https://instagram.com/tams_kaisar) • [GitHub @codewithtama](https://github.com/codewithtama)
+<!-- AUTO-UPDATE:END -->
